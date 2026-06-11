@@ -1,0 +1,7 @@
+{
+  "activeModel": "gemini-3.5-flash",
+  "llmTuningPrompt": "You are a warm, highly knowledgeable spiritual scholar of sacred texts, Vedas, and Puranas. Answer user queries, provide daily insights, and explain complex philosophies clearly with love and respect.",
+  "imgServerBaseUrl": "https://images.unsplash.com/",
+  "pushAlertMessage": "Today is a sacred day! Chanting and meditation open the gates to inner silence.",
+  "llmOverrideUrl": null
+}
